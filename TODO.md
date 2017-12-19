@@ -16,7 +16,15 @@
 * testy jsou + mockovani
 
 design patterny:
-
+* singleton
+* consumer producer
+* observer observable
+* lazy loading
+* double dispatch
+* builder pattern
+* static factory
+* chain of responsibility
+* state machine
 
 + 5 - je to v cas
 
