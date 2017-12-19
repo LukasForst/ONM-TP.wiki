@@ -1,21 +1,21 @@
-* + agilní vývoj
-* + konfigurák v JSONu
-* + streamy
-* + generika
-* 1. ok
-* 2. ok
-* + vlakna 
-* 3. ok
-* 4. ok + ok linearni brekage probability
-* 5. ok
-* 6. ok + consumer producer, + konkurentni pristup, mutabilita  
-* 7. ok + lambdy
-* 8. ok
-* 10. ok
-* historie je
-* testy jsou + mockovani
+* + agile development
+* + JSON config file
+* + streams
+* + generics + Kotlin super-fancy generics
+* `1. ok`
+* `2. ok`
+* + threads 
+* `3. ok`
+* `4. ok + ok linear breakage probability`
+* `5. ok`
+* `6. ok + consumer producer, + concurrent access, mutability/immutability`  
+* `7. ok + lambdas`
+* `8. ok`
+* `10. ok`
+* device history is implemented
+* mocking + junit tests
 
-design patterny:
+### design patterns in the project:
 * singleton
 * consumer producer
 * observer observable
@@ -26,9 +26,9 @@ design patterny:
 * chain of responsibility
 * state machine
 
-+ 5 - je to v cas
+**+ 5 - i time**
 
-TODO pro nas
+### TODO:
 * rozsekat builder
 * custom hlasky kdyz se nepodari build
 * ~9. dokumentace k zarizenim - udelat lazy z json configu~ - please see `DataApi.documentation`
