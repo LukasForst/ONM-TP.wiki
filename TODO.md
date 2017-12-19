@@ -31,4 +31,4 @@ design patterny:
 TODO pro nas
 * rozsekat builder
 * custom hlasky kdyz se nepodari build
-* 9. dokumentace k zarizenim - udelat lazy z json configu
+* ~9. dokumentace k zarizenim - udelat lazy z json configu~ - please see `DataApi.documentation`
